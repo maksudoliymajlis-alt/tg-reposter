@@ -1,0 +1,16 @@
+[Unit]
+Description=Telegram Channel Reposter Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/tg-reposter
+EnvironmentFile=/opt/tg-reposter/.env
+ExecStart=/opt/tg-reposter/tg-reposter
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

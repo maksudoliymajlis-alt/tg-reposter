@@ -1,0 +1,7 @@
+.env
+data/
+build/
+tg-reposter
+*.session
+*.log
+.DS_Store
