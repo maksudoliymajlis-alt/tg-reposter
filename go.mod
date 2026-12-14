@@ -1,6 +1,6 @@
 module tg-reposter
 
-go 1.27
+go 1.24
 
 require github.com/gotd/td v0.166.0
 

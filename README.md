@@ -1,3 +1,5 @@
+[![CI](https://github.com/maksudoliymajlis-alt/tg-reposter/actions/workflows/ci.yml/badge.svg)](https://github.com/maksudoliymajlis-alt/tg-reposter/actions/workflows/ci.yml)
+
 # tg-reposter — Zero-Dependency Telegram Channel Reposter & AI Ad Filter (Go)
 
 Lightweight, single-binary Telegram channel reposter and multi-channel syndication daemon written in **Go**. Built for newsrooms and regional media networks that aggregate public feeds while stripping third-party promotional clutter, preserving UTF-16 Telegram message entities, and filtering covert sponsored posts.
